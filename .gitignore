@@ -216,3 +216,30 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- ai-manga-drama-creator additions ---
+# 生成素材与成片：体积大、可再生，不进仓库
+outputs/
+generated/
+renders/
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+
+# 角色参考图与本地素材：可能含未公开设定，默认不进仓库
+# 如需共享示例图，单独用 git add -f 指定文件
+assets/private/
+reference/
+
+# 模型与缓存
+models/
+*.ckpt
+*.safetensors
+.cache/
+
+# 本地配置与密钥（.env 已被现有模板覆盖，这里补变体）
+.env.*
+!.env.example
+config.local.*
