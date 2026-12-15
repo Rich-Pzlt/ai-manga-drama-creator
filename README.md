@@ -13,6 +13,7 @@ AI 漫剧创作工具包：从剧本到成片的流水线——剧本拆分、�
 - [prompts/prompt-craft.md](prompts/prompt-craft.md)：提示词工艺规范——七段式骨架、角色一致性锁定、逐秒分镜、运镜避坑 5 条与提交前清单（2026-12-15 同步自 video_prompt_craft 技能）。
 - [src/assemble.py](src/assemble.py)：分镜组装工具，读分镜 JSON + templates.json，批量组装中英提示词与负面约束；缺变量逐镜头报错，不产半成品。
 - [examples/](examples/storyboard.example.json)：示例分镜《入宗门》三镜头与组装成品。
+- 角色参考图：青衣少年三视图已生成并实测锁定有效，暂存本地待入仓（规划路径 `assets/characters/`）；v1→v2 实测结论见 prompt-craft 实测记录。
 
 模板的镜头模式改写自开源提示词库 [museaigen/awesome-muse-prompts](https://github.com/museaigen/awesome-muse-prompts)（MIT），已抽象化为带变量的通用模板，未复制原文与素材，详见 [prompts/README.md](prompts/README.md) 的致谢与版权说明。
 
