@@ -10,6 +10,7 @@ AI 漫剧创作工具包：从剧本到成片的流水线——剧本拆分、�
 
 - [prompts/](prompts/README.md)：17 个镜头提示词模板（电影感剧情 7、古风 4、转场/动作/建立 6），中英双语、带变量与负面约束，含结构化 [templates.json](prompts/templates.json) 供程序调用。
 - [prompts/shot-language.md](prompts/shot-language.md)：通用镜头语言骨架——提示词结构公式、时序分段、运镜词表、角色一致性、负面约束与音频写法。
+- [prompts/prompt-craft.md](prompts/prompt-craft.md)：提示词工艺规范——七段式骨架、角色一致性锁定、逐秒分镜、运镜避坑 5 条与提交前清单（2026-12-15 同步自 video_prompt_craft 技能）。
 - [src/assemble.py](src/assemble.py)：分镜组装工具，读分镜 JSON + templates.json，批量组装中英提示词与负面约束；缺变量逐镜头报错，不产半成品。
 - [examples/](examples/storyboard.example.json)：示例分镜《入宗门》三镜头与组装成品。
 
@@ -21,6 +22,7 @@ AI 漫剧创作工具包：从剧本到成片的流水线——剧本拆分、�
 prompts/            镜头提示词模板库（Markdown + templates.json）
   README.md         模板库说明：用法、变量约定、分类索引、版权说明
   shot-language.md  通用镜头语言骨架
+  prompt-craft.md   提示词工艺规范（七段式/一致性锁定/运镜避坑）
   cinematic.md      电影感剧情模板
   ancient-chinese.md  古风模板
   transitions-action.md  转场 / 动作 / 场景建立模板

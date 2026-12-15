@@ -9,6 +9,7 @@ AI 漫剧生成的镜头提示词模板库。模板先行：先把「怎么拍�
 3. 选语言：中文模板与英文模板等价，按目标模型习惯二选一，不要中英混排同一条。
 4. 附负面约束：每个模板自带中英负面约束，与正文一起提交；模型不支持独立负面字段时拼到正文末尾。
 5. 先小样验证：同一模板先生成 1 条确认一致性（角色锚点、画幅、时序），再批量套用到整集。
+6. 复杂镜头先过 [prompt-craft.md](prompt-craft.md) 清单：七段式、一致性锁定、运镜避坑。
 
 程序化调用读 [templates.json](templates.json)：`id / category / title_zh / title_en / variables / prompt_zh / prompt_en / negative / negative_en / ratio / duration`，另有 `scene_zh` 与 `origin_note` 说明适用场景与提炼来源。
 
@@ -25,6 +26,7 @@ AI 漫剧生成的镜头提示词模板库。模板先行：先把「怎么拍�
 | 文件 | 内容 | 模板数 |
 | --- | --- | --- |
 | [shot-language.md](shot-language.md) | 通用镜头语言骨架：结构公式、时序、运镜词表、一致性、负面约束、音频、翻车点 | — |
+| [prompt-craft.md](prompt-craft.md) | 提示词工艺规范：七段式骨架、角色一致性锁定、逐秒分镜、运镜避坑 5 条、常用公式、提交前清单 | — |
 | [cinematic.md](cinematic.md) | 电影感剧情：情绪特写、两次对视、治愈一镜、氛围人像、漫步长镜头，及对峙/悬疑衍生模板 | 7 |
 | [ancient-chinese.md](ancient-chinese.md) | 古风：巨物显形、渺小背影尺度锚、俯首对视、宗门建立（衍生） | 4 |
 | [transitions-action.md](transitions-action.md) | 转场变装、甩镜、BPM 卡点舞、跟随展开街道、三层纵深建立 | 6 |
