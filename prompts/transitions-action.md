@@ -8,7 +8,7 @@
 
 - **ID**：`transition-occlusion-cut`
 - **适用场景**：同场景身份切换、昼夜切换、回忆切回
-- **建议画幅/时长**：9:16 或 16:9 / 10s
+- **建议画幅/时长**：16:9（项目默认横屏，可切 9:16） / 10s
 - **来源说明**：提炼自源仓库转场专题的遮挡硬切模式，空间与造型已抽象化。
 
 变量：
@@ -42,7 +42,7 @@ Negative constraints (EN): No extra cuts, slow costume change, flash transition,
 
 - **ID**：`transition-staged-transformation`
 - **适用场景**：觉醒、变身、身份揭示
-- **建议画幅/时长**：9:16 或 16:9 / 10s
+- **建议画幅/时长**：16:9（项目默认横屏，可切 9:16） / 10s
 - **来源说明**：提炼自源仓库转场专题的分阶段变装模式，造型已抽象化。
 
 变量：
@@ -76,7 +76,7 @@ Negative constraints (EN): No facial distortion, body proportion change, distort
 
 - **ID**：`transition-whip-spin`
 - **适用场景**：视角切换、情绪爆发、登场亮相
-- **建议画幅/时长**：9:16 / 10s
+- **建议画幅/时长**：16:9（项目默认横屏，可切 9:16） / 10s
 - **来源说明**：提炼自源仓库转场专题的甩镜模式，街拍美学已改为剧情机位。
 
 变量：
@@ -91,13 +91,13 @@ Negative constraints (EN): No facial distortion, body proportion change, distort
 中文模板：
 
 ```text
-10秒，9:16，一镜到底。{character}在{space}中行走，{light}。0-{beat_time}秒：低机位跟拍上半身，明确禁止提前转身或甩镜。第{beat_time}秒整秒重拍触发约一圈快速旋转甩镜，画面依次掠过地面、远景与天空并短暂倒转，靠运动模糊遮蔽机位变化。旋转后落到新的机位与景别，人物、服装、空间、光线全部不变，以甩发或转身动作承接残余动势。后段用小动作填满，避免静止。音乐卡点时甩镜必须落在重拍。
+10秒，16:9横屏，一镜到底。{character}在{space}中行走，{light}。0-{beat_time}秒：低机位跟拍上半身，明确禁止提前转身或甩镜。第{beat_time}秒整秒重拍触发约一圈快速旋转甩镜，画面依次掠过地面、远景与天空并短暂倒转，靠运动模糊遮蔽机位变化。旋转后落到新的机位与景别，人物、服装、空间、光线全部不变，以甩发或转身动作承接残余动势。后段用小动作填满，避免静止。音乐卡点时甩镜必须落在重拍。
 ```
 
 English template:
 
 ```text
-10 seconds, 9:16, one continuous take. {character} walks through {space}, {light}. 0-{beat_time}s: low-angle follow of the upper body; explicitly no early turn or whip. At {beat_time}s on the downbeat, a fast roughly full-circle whip spin sweeps past ground, distance and sky with a brief inversion; motion blur hides the camera change. Land in a new angle and shot size with character, costume, space and light unchanged; a hair toss or turn absorbs the residual momentum. Fill the tail with small actions, never stillness. If music-driven, the whip must land on the beat.
+10 seconds, 16:9 horizontal, one continuous take. {character} walks through {space}, {light}. 0-{beat_time}s: low-angle follow of the upper body; explicitly no early turn or whip. At {beat_time}s on the downbeat, a fast roughly full-circle whip spin sweeps past ground, distance and sky with a brief inversion; motion blur hides the camera change. Land in a new angle and shot size with character, costume, space and light unchanged; a hair toss or turn absorbs the residual momentum. Fill the tail with small actions, never stillness. If music-driven, the whip must land on the beat.
 ```
 
 负面约束（中文）：禁止换脸、服装变化、转场后人物变样、甩镜迟到或提前、肢体手指错误、建筑扭曲、闪烁、硬切、低清、字幕、水印。
@@ -107,8 +107,8 @@ Negative constraints (EN): No face change, costume change, character looking dif
 ### BPM 上半身卡点舞骨架
 
 - **ID**：`action-bpm-upper-body-dance`
-- **适用场景**：竖屏卡点段、角色才艺展示；全身舞蹈/打斗只借分段原则
-- **建议画幅/时长**：9:16 / 10s
+- **适用场景**：横屏卡点段、角色才艺展示；全身舞蹈/打斗只借分段原则
+- **建议画幅/时长**：16:9（项目默认横屏，可切 9:16） / 10s
 - **来源说明**：提炼自源仓库舞蹈专题的两种舞句骨架；源中无全身舞蹈或舞台跟拍。
 
 变量：
@@ -123,13 +123,13 @@ Negative constraints (EN): No face change, costume change, character looking dif
 中文模板：
 
 ```text
-10秒，9:16，24fps，按{bpm} BPM 编排，固定平视机位，头顶保留约五分之一留白，一镜到底。{character}半身表演，{background}锁定。双脚固定、骨盆稳定、仅上半身参与。按1.5-2秒一个舞句分段，每组动作只执行一次、不循环：{style}。重拍干脆制动、弱拍释放，头发与服装材质随惯性响应。动作持续到最后一帧。成片可静音生成、后期配乐，或写明音乐类型，二选一。
+10秒，16:9横屏，24fps，按{bpm} BPM 编排，固定平视机位，头顶保留约五分之一留白，一镜到底。{character}半身表演，{background}锁定。双脚固定、骨盆稳定、仅上半身参与。按1.5-2秒一个舞句分段，每组动作只执行一次、不循环：{style}。重拍干脆制动、弱拍释放，头发与服装材质随惯性响应。动作持续到最后一帧。成片可静音生成、后期配乐，或写明音乐类型，二选一。
 ```
 
 English template:
 
 ```text
-10 seconds, 9:16, 24fps, choreographed to {bpm} BPM, locked-off eye-level camera, about one fifth headroom, one continuous take. {character} performs upper-body only against locked {background}. Feet planted, pelvis stable. Segment into 1.5-2 second phrases, each executed once, never looped: {style}. Hard stops on downbeats, release on offbeats; hair and costume material respond with inertia. Motion continues to the final frame. Either generate silent for later music, or state the music type — pick one.
+10 seconds, 16:9 horizontal, 24fps, choreographed to {bpm} BPM, locked-off eye-level camera, about one fifth headroom, one continuous take. {character} performs upper-body only against locked {background}. Feet planted, pelvis stable. Segment into 1.5-2 second phrases, each executed once, never looped: {style}. Hard stops on downbeats, release on offbeats; hair and costume material respond with inertia. Motion continues to the final frame. Either generate silent for later music, or state the music type — pick one.
 ```
 
 负面约束（中文）：禁止重复绕手、反复耸肩、循环舞句、机械抽搐、慢动作、脚步移动、换脸、变装、身材变化、镜头移动、字幕、水印。

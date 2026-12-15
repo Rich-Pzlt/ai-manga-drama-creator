@@ -8,7 +8,7 @@
 
 - **ID**：`ancient-giant-reveal`
 - **适用场景**：神兽、法相、巨型机关、敌方旗舰登场
-- **建议画幅/时长**：9:16 / 10s
+- **建议画幅/时长**：16:9（项目默认横屏，可切 9:16） / 10s
 - **来源说明**：提炼自源仓库古风专题唯一一条的显形结构，神兽与人物已抽象化。
 
 变量：
@@ -23,13 +23,13 @@
 中文模板：
 
 ```text
-10秒，9:16竖屏，低机位远景，镜头基本固定、只许极轻微前推。{small_character}以背影站在画面一角，占画面高度约十分之一，{foreground_anchor}作前景锚点全程不许出画，{landscape}为中远景。0-1秒：云雾中只露{giant}的局部（双眼或一角）。1-4秒：肢体踏入画面，云层/尘土被气流推开，关节与重心联动。4-7秒：身体越过地标逼近，遮挡天空并投下移动阴影。7-9秒：全貌占满画面上部。9-10秒：俯首停在小人物前方、留空气距离不接触，定格收尾。尺度变化全部来自巨物真实位移，禁止靠推镜放大，小人物大小全程不变。
+10秒，16:9横屏，低机位远景，镜头基本固定、只许极轻微前推。{small_character}以背影站在画面一角，占画面高度约十分之一，{foreground_anchor}作前景锚点全程不许出画，{landscape}为中远景。0-1秒：云雾中只露{giant}的局部（双眼或一角）。1-4秒：肢体踏入画面，云层/尘土被气流推开，关节与重心联动。4-7秒：身体越过地标逼近，遮挡天空并投下移动阴影。7-9秒：全貌占满画面上部。9-10秒：俯首停在小人物前方、留空气距离不接触，定格收尾。尺度变化全部来自巨物真实位移，禁止靠推镜放大，小人物大小全程不变。
 ```
 
 English template:
 
 ```text
-10 seconds, 9:16 vertical, low-angle wide shot, camera essentially locked with only a very slight push-in. {small_character} stands with back to camera in one corner, about one tenth of frame height; {foreground_anchor} anchors the foreground and must never leave frame; {landscape} fills mid and far ground. 0-1s: only part of {giant} shows through mist (eyes or one corner). 1-4s: a limb steps into frame, clouds or dust pushed aside, joints and weight shifting together. 4-7s: the body passes the landmark, covering the sky and casting a moving shadow. 7-9s: the full form fills the upper frame. 9-10s: it bows its head before the small figure, stopping with air between them, held. All scale change comes from the giant's real movement; never fake it with zoom. The small figure's size never changes.
+10 seconds, 16:9 horizontal, low-angle wide shot, camera essentially locked with only a very slight push-in. {small_character} stands with back to camera in one corner, about one tenth of frame height; {foreground_anchor} anchors the foreground and must never leave frame; {landscape} fills mid and far ground. 0-1s: only part of {giant} shows through mist (eyes or one corner). 1-4s: a limb steps into frame, clouds or dust pushed aside, joints and weight shifting together. 4-7s: the body passes the landmark, covering the sky and casting a moving shadow. 7-9s: the full form fills the upper frame. 9-10s: it bows its head before the small figure, stopping with air between them, held. All scale change comes from the giant's real movement; never fake it with zoom. The small figure's size never changes.
 ```
 
 负面约束（中文）：禁止眼睛复制、双脸叠化、多头多肢、毛发或材质融化、切镜、人物变大、前景锚点出画、标志发光、魔法粒子、宠物化或卡通化、静态图缩放冒充运动、字幕、水印。
@@ -40,7 +40,7 @@ Negative constraints (EN): No duplicated eyes, double-face blending, extra heads
 
 - **ID**：`ancient-small-back-anchor`
 - **适用场景**：人物登场、面对庞大世界/势力的一刻
-- **建议画幅/时长**：9:16 或 16:9 / 8-10s
+- **建议画幅/时长**：16:9（项目默认横屏，可切 9:16） / 8-10s
 - **来源说明**：提炼自源仓库古风专题的尺度锚写法。
 
 变量：
@@ -72,7 +72,7 @@ Negative constraints (EN): No face reveal, turning, walking, figure growing, mul
 
 - **ID**：`ancient-bow-standoff`
 - **适用场景**：神明/师尊/宿敌压迫式收尾
-- **建议画幅/时长**：9:16 / 10s
+- **建议画幅/时长**：16:9（项目默认横屏，可切 9:16） / 10s
 - **来源说明**：提炼自源仓库古风专题的收尾与音画同步写法。
 
 变量：
@@ -104,7 +104,7 @@ Negative constraints (EN): No actual contact, retreating or kneeling, roaring, m
 
 - **ID**：`ancient-sect-establishing-derived`
 - **适用场景**：新地图开场：宗门、边塞、古镇（由纪实三层纵深 + 古风元素衍生）
-- **建议画幅/时长**：16:9 或 9:16 / 10s
+- **建议画幅/时长**：16:9（项目默认横屏，可切 9:16） / 10s
 - **来源说明**：衍生模板：源仓库古风仅 1 条，此模板由纪实专题三层纵深结构嫁接古风元素。
 
 变量：

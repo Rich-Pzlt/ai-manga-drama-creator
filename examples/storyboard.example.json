@@ -1,0 +1,32 @@
+{
+    "shots": [
+        {
+            "template": "ancient-sect-establishing-derived",
+            "vars": {
+                "character": "\u9752\u8863\u5c11\u5e74\uff0c\u675f\u53d1\uff0c\u8170\u60ac\u65e7\u6728\u5251\uff0c\u80cc\u5f71\u5165\u753b",
+                "foreground": "\u524d\u666f\u662f\u6302\u7740\u9732\u6c34\u7684\u677e\u679d\u4e0e\u534a\u63a9\u7684\u77f3\u7891",
+                "landmark": "\u4e91\u96fe\u4e2d\u7684\u5b97\u95e8\u5c71\u95e8\u4e0e\u5c42\u53e0\u6bbf\u5b87",
+                "path": "\u4e00\u6761\u77f3\u9636\u4ece\u524d\u666f\u873f\u8712\u901a\u5411\u5c71\u95e8"
+            }
+        },
+        {
+            "template": "ancient-small-back-anchor",
+            "vars": {
+                "accent_color": "\u8863\u6446\u4e00\u62b9\u6731\u7ea2\u5251\u7a57",
+                "character": "\u9752\u8863\u5c11\u5e74\uff0c\u675f\u53d1\uff0c\u8170\u60ac\u65e7\u6728\u5251",
+                "vast_setting": "\u4e91\u6d77\u7ffb\u6d8c\u7684\u5343\u7ea7\u77f3\u9636\u4e0e\u4e24\u4fa7\u7edd\u58c1",
+                "wind_strength": "\u5c71\u98ce\u6e10\u5f3a\uff0c\u8863\u6446\u4e0e\u53d1\u675f\u88ab\u5439\u5411\u4e00\u4fa7"
+            }
+        },
+        {
+            "template": "ancient-bow-standoff",
+            "vars": {
+                "character": "\u9752\u8863\u5c11\u5e74\u5728\u53f0\u9636\u4e0b\u505c\u6b65\uff0c\u5fae\u5fae\u4fef\u9996\u5374\u4e0d\u9000\u8ba9",
+                "music_ladder": "\u4f4e\u6c89\u9f13\u70b9\u9010\u5c42\u52a0\u5bc6\uff0c\u6700\u540e\u4e00\u8bb0\u843d\u5728\u4e24\u4eba\u5bf9\u89c6\u77ac\u95f4",
+                "powerful": "\u767d\u53d1\u957f\u8001\u7acb\u4e8e\u6bbf\u524d\u9ad8\u53f0\uff0c\u8863\u888d\u65e0\u98ce\u81ea\u52a8",
+                "setting": "\u6668\u96fe\u672a\u6563\u7684\u5b97\u95e8\u5927\u6bbf\u5e7f\u573a"
+            }
+        }
+    ],
+    "title": "\u793a\u4f8b\u5206\u955c\u300a\u5165\u5b97\u95e8\u300b\u4e09\u955c\u5934"
+}

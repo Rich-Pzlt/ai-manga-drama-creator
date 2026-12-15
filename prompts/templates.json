@@ -74,7 +74,7 @@
       "prompt_en": "10 seconds, {color_palette}, subtle handheld sway. {character} in {setting}; the character barely moves and the wind carries the motion: fine strands move first, then hair masses, then hems and accessories respond with inertial delay. 0-3s: head lowered, eyes down, {wind_element} stirring. 3-5s: first gaze up at {gaze_target} through wind-blown hair. 5-7s: turn to look into the distance, hair crossing the face. 7-10s: cut to a closer, slightly lower second gaze held to the end. Brief exposure shifts may recover naturally.",
       "negative": "禁止主动撩发、大笑、挥手、说话口型、换脸、瞳孔异常、发丝穿脸、服装变色或部件消失、背景静止、频繁变焦、慢动作、字幕、水印。",
       "negative_en": "No deliberate hair-touching, laughing, waving, speaking mouth shapes, face change, abnormal pupils, hair clipping through the face, costume color change or disappearing parts, frozen background, frequent zooming, slow motion, subtitles, or watermark.",
-      "ratio": "16:9 或 4:3",
+      "ratio": "16:9",
       "duration": "10s",
       "origin_note": "提炼自源仓库电影感专题的两次对视结构，帧级细节已降级为秒级分段。"
     },
@@ -174,7 +174,7 @@
       "prompt_en": "10 seconds, one continuous long take, {time_light}. {character} walks out into {street}; the camera follows smoothly at eye height from front-side to back-side, like a companion strolling alongside. Keep recognizable lived-in background detail and moderate clutter, no excessive blur. Midway, the character glances toward {destination_hint}, then walks on. One continuous action, no segment timing; space unfolding carries the shot.",
       "negative": "禁止过度磨皮、夸张虚化、僵硬摆拍、慢动作、突然切镜、变脸、肢体畸形、背景扭曲、字幕、水印、界面元素。",
       "negative_en": "No excessive smoothing, exaggerated blur, stiff posing, slow motion, sudden cuts, face change, distorted limbs, warped background, subtitles, watermark, or UI elements.",
-      "ratio": "4:3 或 16:9",
+      "ratio": "16:9",
       "duration": "10s",
       "origin_note": "提炼自源仓库电影感专题的跟随漫步模式，具体地点已抽象化。"
     },
@@ -270,11 +270,11 @@
           "description_zh": "前景锚点：古松、石碑、旗杆，全程不许出画"
         }
       ],
-      "prompt_zh": "10秒，9:16竖屏，低机位远景，镜头基本固定、只许极轻微前推。{small_character}以背影站在画面一角，占画面高度约十分之一，{foreground_anchor}作前景锚点全程不许出画，{landscape}为中远景。0-1秒：云雾中只露{giant}的局部（双眼或一角）。1-4秒：肢体踏入画面，云层/尘土被气流推开，关节与重心联动。4-7秒：身体越过地标逼近，遮挡天空并投下移动阴影。7-9秒：全貌占满画面上部。9-10秒：俯首停在小人物前方、留空气距离不接触，定格收尾。尺度变化全部来自巨物真实位移，禁止靠推镜放大，小人物大小全程不变。",
-      "prompt_en": "10 seconds, 9:16 vertical, low-angle wide shot, camera essentially locked with only a very slight push-in. {small_character} stands with back to camera in one corner, about one tenth of frame height; {foreground_anchor} anchors the foreground and must never leave frame; {landscape} fills mid and far ground. 0-1s: only part of {giant} shows through mist (eyes or one corner). 1-4s: a limb steps into frame, clouds or dust pushed aside, joints and weight shifting together. 4-7s: the body passes the landmark, covering the sky and casting a moving shadow. 7-9s: the full form fills the upper frame. 9-10s: it bows its head before the small figure, stopping with air between them, held. All scale change comes from the giant's real movement; never fake it with zoom. The small figure's size never changes.",
+      "prompt_zh": "10秒，16:9横屏，低机位远景，镜头基本固定、只许极轻微前推。{small_character}以背影站在画面一角，占画面高度约十分之一，{foreground_anchor}作前景锚点全程不许出画，{landscape}为中远景。0-1秒：云雾中只露{giant}的局部（双眼或一角）。1-4秒：肢体踏入画面，云层/尘土被气流推开，关节与重心联动。4-7秒：身体越过地标逼近，遮挡天空并投下移动阴影。7-9秒：全貌占满画面上部。9-10秒：俯首停在小人物前方、留空气距离不接触，定格收尾。尺度变化全部来自巨物真实位移，禁止靠推镜放大，小人物大小全程不变。",
+      "prompt_en": "10 seconds, 16:9 horizontal, low-angle wide shot, camera essentially locked with only a very slight push-in. {small_character} stands with back to camera in one corner, about one tenth of frame height; {foreground_anchor} anchors the foreground and must never leave frame; {landscape} fills mid and far ground. 0-1s: only part of {giant} shows through mist (eyes or one corner). 1-4s: a limb steps into frame, clouds or dust pushed aside, joints and weight shifting together. 4-7s: the body passes the landmark, covering the sky and casting a moving shadow. 7-9s: the full form fills the upper frame. 9-10s: it bows its head before the small figure, stopping with air between them, held. All scale change comes from the giant's real movement; never fake it with zoom. The small figure's size never changes.",
       "negative": "禁止眼睛复制、双脸叠化、多头多肢、毛发或材质融化、切镜、人物变大、前景锚点出画、标志发光、魔法粒子、宠物化或卡通化、静态图缩放冒充运动、字幕、水印。",
       "negative_en": "No duplicated eyes, double-face blending, extra heads or limbs, melting fur or materials, cuts, the small figure growing, foreground anchor leaving frame, glowing emblems, magic particles, pet-like or cartoon rendering, still-image zoom faking motion, subtitles, or watermark.",
-      "ratio": "9:16",
+      "ratio": "16:9",
       "duration": "10s",
       "origin_note": "提炼自源仓库古风专题唯一一条的显形结构，神兽与人物已抽象化。"
     },
@@ -306,7 +306,7 @@
       "prompt_en": "10 seconds, locked-off wide shot. {character} seen purely from behind in one corner of the frame, single-digit percent of frame height, never showing the face, never turning or walking. {accent_color} is the only strong color; everything else is desaturated. The figure's only motion is cloak, hair ribbon and hems in the wind, wind {wind_strength}. {vast_setting} changes slowly (drifting clouds, fluttering banners) against the figure's stillness. End held on the same composition.",
       "negative": "禁止露脸、转身、行走、人物变大、多处高饱和色、衣发静止、镜头大幅移动、字幕、水印。不露脸即无变脸风险，不要追加面部描写。",
       "negative_en": "No face reveal, turning, walking, figure growing, multiple saturated colors, frozen cloth or hair, large camera moves, subtitles, or watermark. No face means no face-change risk; do not add facial description.",
-      "ratio": "9:16 或 16:9",
+      "ratio": "16:9",
       "duration": "8-10s",
       "origin_note": "提炼自源仓库古风专题的尺度锚写法。"
     },
@@ -338,7 +338,7 @@
       "prompt_en": "10 seconds, locked-off camera. {powerful} slowly bows or leans toward {character}, stopping just short of contact with a clear air gap, never touching. {character} does not step back; the only motion is cloth and hair stirred by rising airflow. Music climbs in steps synced to the picture: {music_ladder}, resolving into a long held tone with reverb tail. Ambient sound (wind, cloth, distant water) supports; state explicitly if there is no dialogue. Final second held on the locked gaze.",
       "negative": "禁止实际接触、人物后退或跪拜、咆哮、现代流行或电子配乐、魔法粒子、发光特效、切镜、字幕、水印。",
       "negative_en": "No actual contact, retreating or kneeling, roaring, modern pop or electronic score, magic particles, glowing effects, cuts, subtitles, or watermark.",
-      "ratio": "9:16",
+      "ratio": "16:9",
       "duration": "10s",
       "origin_note": "提炼自源仓库古风专题的收尾与音画同步写法。"
     },
@@ -370,7 +370,7 @@
       "prompt_en": "10 seconds, one take, slow handheld push forward with breathing micro-shake. Advance along {path}: foreground {foreground} gives scale and partial occlusion, midground {character} walks away from camera setting direction, background {landmark} fixes the geography. Layered motion: banners or hems flutter, distant figures move slightly, mist drifts. Overcast diffuse light or early side light, cool grey or teal base, the single warm accent reserved for costume or lamplight.",
       "negative": "禁止艳丽高光、塑料平滑感、人物转身露脸、前景物出画后又出现、建筑变形、字幕、水印。",
       "negative_en": "No garish highlights, plastic smoothness, character turning to face camera, foreground objects leaving and re-entering, warped architecture, subtitles, or watermark.",
-      "ratio": "16:9 或 9:16",
+      "ratio": "16:9",
       "duration": "10s",
       "origin_note": "衍生模板：源仓库古风仅 1 条，此模板由纪实专题三层纵深结构嫁接古风元素。"
     },
@@ -410,7 +410,7 @@
       "prompt_en": "10 seconds, subtle handheld sway, exactly one hidden hard cut at about {cut_time}s. {character} in {space}, {before_look}. 0-{cut_time}s: the character walks toward {occluder}, raises a hand to face height, grips and pushes it; the occluder sweeps close past the lens with natural motion blur; before the cut the character is centered, head lowered. At the cut, instantly switch to {after_look} with position, head angle and spatial geometry unchanged. After the cut, slowly raise the head to camera as the shot drifts closer, ending with small movements. No dissolves, fades, flashes or magic particles.",
       "negative": "禁止额外剪辑、缓慢换装、闪光转场、换脸、多余手、手指变形、切后残留旧造型部件、空间几何变化、悬浮配饰、字幕、水印。音频二选一写明：无音乐只留环境拟音，或卡点音乐。",
       "negative_en": "No extra cuts, slow costume change, flash transition, face change, extra hands, distorted fingers, leftover pieces of the old look, changing spatial geometry, floating accessories, subtitles, or watermark. State audio explicitly: ambient foley only, or beat-synced music.",
-      "ratio": "9:16 或 16:9",
+      "ratio": "16:9",
       "duration": "10s",
       "origin_note": "提炼自源仓库转场专题的遮挡硬切模式，空间与造型已抽象化。"
     },
@@ -450,7 +450,7 @@
       "prompt_en": "10 seconds, one continuous take. {character} opens in the unawakened state, still and gathering. 0-2.5s: establish the initial state. 2.5-4s: {trigger}, {stage1} completes. 4-6s: {stage2}. 6-7s: {stage3}. 7-10s: slow motion or steady shot presenting {final_look}, environmental motion in the background. Each stage changes only one category; facial features and body proportions never change; motion momentum links the stages, not flashes.",
       "negative": "禁止五官变形、身体比例变化、手指畸形、一帧全换、闪光转场、字幕、水印。服装设计服从角色身份，不做身体凝视式描写。",
       "negative_en": "No facial distortion, body proportion change, distorted fingers, all-at-once change in one frame, flash transition, subtitles, or watermark. Costume serves character identity; no body-gaze description.",
-      "ratio": "9:16 或 16:9",
+      "ratio": "16:9",
       "duration": "10s",
       "origin_note": "提炼自源仓库转场专题的分阶段变装模式，造型已抽象化。"
     },
@@ -478,11 +478,11 @@
           "description_zh": "触发秒数，整秒重拍点"
         }
       ],
-      "prompt_zh": "10秒，9:16，一镜到底。{character}在{space}中行走，{light}。0-{beat_time}秒：低机位跟拍上半身，明确禁止提前转身或甩镜。第{beat_time}秒整秒重拍触发约一圈快速旋转甩镜，画面依次掠过地面、远景与天空并短暂倒转，靠运动模糊遮蔽机位变化。旋转后落到新的机位与景别，人物、服装、空间、光线全部不变，以甩发或转身动作承接残余动势。后段用小动作填满，避免静止。音乐卡点时甩镜必须落在重拍。",
-      "prompt_en": "10 seconds, 9:16, one continuous take. {character} walks through {space}, {light}. 0-{beat_time}s: low-angle follow of the upper body; explicitly no early turn or whip. At {beat_time}s on the downbeat, a fast roughly full-circle whip spin sweeps past ground, distance and sky with a brief inversion; motion blur hides the camera change. Land in a new angle and shot size with character, costume, space and light unchanged; a hair toss or turn absorbs the residual momentum. Fill the tail with small actions, never stillness. If music-driven, the whip must land on the beat.",
+      "prompt_zh": "10秒，16:9，一镜到底。{character}在{space}中行走，{light}。0-{beat_time}秒：低机位跟拍上半身，明确禁止提前转身或甩镜。第{beat_time}秒整秒重拍触发约一圈快速旋转甩镜，画面依次掠过地面、远景与天空并短暂倒转，靠运动模糊遮蔽机位变化。旋转后落到新的机位与景别，人物、服装、空间、光线全部不变，以甩发或转身动作承接残余动势。后段用小动作填满，避免静止。音乐卡点时甩镜必须落在重拍。",
+      "prompt_en": "10 seconds, 16:9, one continuous take. {character} walks through {space}, {light}. 0-{beat_time}s: low-angle follow of the upper body; explicitly no early turn or whip. At {beat_time}s on the downbeat, a fast roughly full-circle whip spin sweeps past ground, distance and sky with a brief inversion; motion blur hides the camera change. Land in a new angle and shot size with character, costume, space and light unchanged; a hair toss or turn absorbs the residual momentum. Fill the tail with small actions, never stillness. If music-driven, the whip must land on the beat.",
       "negative": "禁止换脸、服装变化、转场后人物变样、甩镜迟到或提前、肢体手指错误、建筑扭曲、闪烁、硬切、低清、字幕、水印。",
       "negative_en": "No face change, costume change, character looking different after the transition, late or early whip, limb or finger errors, warped architecture, flicker, hard cuts, low resolution, subtitles, or watermark.",
-      "ratio": "9:16",
+      "ratio": "16:9",
       "duration": "10s",
       "origin_note": "提炼自源仓库转场专题的甩镜模式，街拍美学已改为剧情机位。"
     },
@@ -491,7 +491,7 @@
       "category": "transitions-action",
       "title_zh": "BPM 上半身卡点舞骨架",
       "title_en": "BPM Upper-body Beat Dance Skeleton",
-      "scene_zh": "竖屏卡点段、角色才艺展示；全身舞蹈/打斗只借分段原则",
+      "scene_zh": "横屏卡点段、角色才艺展示；全身舞蹈/打斗只借分段原则",
       "variables": [
         {
           "name": "character",
@@ -510,11 +510,11 @@
           "description_zh": "锁定背景"
         }
       ],
-      "prompt_zh": "10秒，9:16，24fps，按{bpm} BPM 编排，固定平视机位，头顶保留约五分之一留白，一镜到底。{character}半身表演，{background}锁定。双脚固定、骨盆稳定、仅上半身参与。按1.5-2秒一个舞句分段，每组动作只执行一次、不循环：{style}。重拍干脆制动、弱拍释放，头发与服装材质随惯性响应。动作持续到最后一帧。成片可静音生成、后期配乐，或写明音乐类型，二选一。",
-      "prompt_en": "10 seconds, 9:16, 24fps, choreographed to {bpm} BPM, locked-off eye-level camera, about one fifth headroom, one continuous take. {character} performs upper-body only against locked {background}. Feet planted, pelvis stable. Segment into 1.5-2 second phrases, each executed once, never looped: {style}. Hard stops on downbeats, release on offbeats; hair and costume material respond with inertia. Motion continues to the final frame. Either generate silent for later music, or state the music type — pick one.",
+      "prompt_zh": "10秒，16:9，24fps，按{bpm} BPM 编排，固定平视机位，头顶保留约五分之一留白，一镜到底。{character}半身表演，{background}锁定。双脚固定、骨盆稳定、仅上半身参与。按1.5-2秒一个舞句分段，每组动作只执行一次、不循环：{style}。重拍干脆制动、弱拍释放，头发与服装材质随惯性响应。动作持续到最后一帧。成片可静音生成、后期配乐，或写明音乐类型，二选一。",
+      "prompt_en": "10 seconds, 16:9, 24fps, choreographed to {bpm} BPM, locked-off eye-level camera, about one fifth headroom, one continuous take. {character} performs upper-body only against locked {background}. Feet planted, pelvis stable. Segment into 1.5-2 second phrases, each executed once, never looped: {style}. Hard stops on downbeats, release on offbeats; hair and costume material respond with inertia. Motion continues to the final frame. Either generate silent for later music, or state the music type — pick one.",
       "negative": "禁止重复绕手、反复耸肩、循环舞句、机械抽搐、慢动作、脚步移动、换脸、变装、身材变化、镜头移动、字幕、水印。",
       "negative_en": "No repeated hand circles, repeated shrugging, looped phrases, mechanical twitching, slow motion, foot movement, face change, costume change, body change, camera movement, subtitles, or watermark.",
-      "ratio": "9:16",
+      "ratio": "16:9",
       "duration": "10s",
       "origin_note": "提炼自源仓库舞蹈专题的两种舞句骨架；源中无全身舞蹈或舞台跟拍。"
     },
@@ -546,7 +546,7 @@
       "prompt_en": "10 seconds, one continuous long take at normal speed, {season_light}. The camera moves at the same speed as {character}, drifting from front-side to side to back-side with restrained handheld rise and fall. The character is the moving anchor; details of {street} enter frame in sequence, lived-in and slightly messy, never empty or staged. Action chain: enter frame, travel, cloth and hair in the wind, glance at {glance_target}, continue forward. No second-by-second segmentation.",
       "negative": "禁止过度磨皮、夸张虚化、过度饱和、僵硬摆拍、慢动作、突然切镜、换脸、肢体畸形、交通工具变形、运动不一致、穿模、字幕、水印。",
       "negative_en": "No excessive smoothing, exaggerated blur, oversaturation, stiff posing, slow motion, sudden cuts, face change, distorted limbs, deformed vehicle, inconsistent motion, clipping, subtitles, or watermark.",
-      "ratio": "4:3 或 16:9",
+      "ratio": "16:9",
       "duration": "10s",
       "origin_note": "提炼自源仓库纪实专题的跟拍模式，地域细节已抽象化。"
     },
